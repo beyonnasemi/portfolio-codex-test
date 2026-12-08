@@ -1,0 +1,13 @@
+# 이 PC에서만 쓰는 작업 메모
+CLAUDE.md
+
+# 운영체제 파일과 로컬 설정
+.DS_Store
+.env
+.env.*
+!.env.example
+
+# 비밀키 파일
+*.pem
+*.key
+*.p12
