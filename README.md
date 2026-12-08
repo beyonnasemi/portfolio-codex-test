@@ -8,6 +8,13 @@ https://beyonnasemi.github.io/portfolio-codex-test/
 
 GitHub 저장소 `beyonnasemi/portfolio-codex-test`의 `main` 브랜치를 GitHub Pages로 배포합니다. 이후 변경 사항을 커밋하고 `git push`를 실행하면 같은 주소에 반영됩니다.
 
+## 휴대폰 설치
+
+- 안드로이드: Chrome에서 공개 주소를 열고 메뉴(⋮)의 ‘앱 설치’ 또는 ‘설치 및 바로가기 만들기’ → ‘설치’를 선택합니다.
+- iPhone: Safari에서 공개 주소를 열고 공유 → ‘홈 화면에 추가’ → ‘웹 앱으로 열기’가 보이면 켜기 → 추가 순서로 진행합니다.
+
+설치 후 홈 화면의 `AI` 아이콘으로 열어 홈과 프로젝트 목록을 확인합니다. 핵심 화면과 파일은 서비스 워커가 저장해 연결이 끊겨도 다시 열 수 있습니다. 외부 웹 글꼴이나 나중에 연결할 외부 결과물은 인터넷이 필요할 수 있습니다.
+
 ## 로컬에서 보기
 
 이 폴더에서 `python3 -m http.server 8000`을 실행한 뒤 브라우저에서 `http://localhost:8000`을 엽니다. 설치 관련 기능은 공개 HTTPS 주소에서 최종 확인합니다.

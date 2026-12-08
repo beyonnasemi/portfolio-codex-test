@@ -120,4 +120,12 @@
   if (grid) renderHome(grid);
   const detail = document.getElementById("project-detail");
   if (detail) renderDetail(detail);
+
+  if ("serviceWorker" in navigator) {
+    window.addEventListener("load", () => {
+      navigator.serviceWorker.register(new URL("sw.js", document.baseURI)).catch((error) => {
+        console.warn("Service worker registration failed:", error);
+      });
+    });
+  }
 })();
