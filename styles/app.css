@@ -66,7 +66,7 @@
       .identity { gap:0 8px; }
       .identity strong { font-size:1rem; }
       .identity span { width:100%; font-size:.72rem; }
-      .header-link { font-size:.76rem; }
+      .header-link { display:inline-flex; align-items:center; min-height:44px; font-size:.76rem; }
       .hero { padding:72px 0 66px; }
       .eyebrow { gap:5px 13px; margin-bottom:24px; font-size:.68rem; }
       h1 { font-size:clamp(3.25rem,13.5vw,5.5rem); line-height:1.06; letter-spacing:-.078em; }
@@ -80,7 +80,8 @@
       .project-card { padding:27px; }
       .card-title { font-size:clamp(2.35rem,9vw,4rem); }
       .card-mark { font-size:12rem; }
-      .site-footer { margin-top:74px; }
+      .site-footer { align-items:center; margin-top:74px; }
+      .footer-link { display:inline-flex; align-items:center; min-height:44px; }
     }
     @media (max-width:360px) {
       .page { width:calc(100% - 28px); }
