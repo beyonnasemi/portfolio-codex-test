@@ -1,0 +1,91 @@
+<!doctype html>
+<html lang="ko">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="color-scheme" content="light dark">
+  <title>홍길동 · AI 실무 프로젝트 과정</title>
+  <style>
+    :root { 
+--bg:#f8dff1;--surface:#fff0a8;--hero:#ed5a75;--text:#321a5c;--muted:#634d80;--line:#a46ba9;--accent:#5425a5;--accent-text:#fff;--radius:22px;--weight:860;--shadow:0 18px 34px rgba(86,24,139,.14);--font-body:"Trebuchet MS","Apple SD Gothic Neo",sans-serif;--font-display:"Arial Rounded MT Bold","Apple SD Gothic Neo",sans-serif;--art-a:#ffae59;--art-b:#ff6d8b; }
+    * { box-sizing: border-box; }
+    html { scroll-behavior: smooth; }
+    body { margin: 0; min-width: 280px; background: var(--bg); color: var(--text); font-family: var(--font-body); line-height: 1.6; }
+    a { color: inherit; }
+    .page { width: min(1120px, calc(100% - 64px)); margin: 0 auto; }
+    .site-header { display: flex; align-items: center; justify-content: space-between; gap: 20px; min-height: 80px; border-bottom: 1px solid var(--line); }
+    .identity { display: flex; align-items: baseline; flex-wrap: wrap; gap: 6px 16px; }
+    .identity strong { font-size: 1.08rem; }
+    .identity span { font-size: .86rem; color: var(--muted); }
+    .top-link { text-decoration: none; white-space: nowrap; font-size: .9rem; font-weight: 700; border-bottom: 1px solid currentColor; }
+    .top-link:focus-visible, .cta:focus-visible { outline: 3px solid var(--accent); outline-offset: 5px; }
+    .hero { position: relative; overflow: hidden; margin: 36px 0 76px; padding: clamp(34px, 6vw, 70px); min-height: 394px; border: 1px solid var(--line); border-radius: var(--radius); background: var(--hero); box-shadow: var(--shadow); }
+    .eyebrow { display: flex; flex-wrap: wrap; gap: 8px 18px; margin-bottom: 26px; font-size: .76rem; font-weight: 700; color: var(--muted); }
+    h1 { max-width: 880px; margin: 0; font-family: var(--font-display); font-weight: var(--weight); font-size: clamp(2.5rem, 5.5vw, 4.85rem); line-height: 1.19; letter-spacing: -.06em; overflow-wrap: anywhere; }
+    .lead { max-width: 680px; margin: 24px 0 28px; color: var(--muted); font-size: clamp(.95rem, 1.5vw, 1.08rem); }
+    .cta { display: inline-flex; align-items: center; gap: 14px; padding: 11px 19px; border: 1px solid var(--accent); border-radius: calc(var(--radius) * .65); background: var(--accent); color: var(--accent-text); text-decoration: none; font-size: .88rem; font-weight: 750; }
+    .cta span { font-size: 1.15em; }
+    .section-head { display: flex; justify-content: space-between; align-items: end; gap: 18px; margin-bottom: 20px; }
+    .section-kicker { margin: 0 0 3px; color: var(--muted); font-size: .7rem; font-weight: 700; letter-spacing: .1em; }
+    h2 { margin: 0; font-family: var(--font-display); font-weight: var(--weight); font-size: clamp(1.7rem, 3vw, 2.3rem); letter-spacing: -.045em; }
+    .section-count { color: var(--muted); font-size: .85rem; white-space: nowrap; }
+    .project-grid { display: grid; grid-template-columns: repeat(2, minmax(0, 1fr)); gap: 20px; }
+    .project-card { position: relative; overflow: hidden; display: flex; flex-direction: column; min-width: 0; min-height: 262px; padding: 26px; border: 1px solid var(--line); border-radius: var(--radius); background: var(--surface); box-shadow: var(--shadow); }
+    .card-top { display: flex; justify-content: space-between; align-items: start; gap: 12px; z-index: 1; }
+    .project-number { color: var(--muted); font-size: .79rem; font-weight: 800; }
+    .status { padding: 4px 10px; border: 1px solid var(--line); border-radius: 999px; font-size: .72rem; font-weight: 750; white-space: nowrap; }
+    .card-art { flex: 1; min-height: 97px; margin: 20px 0 16px; border-radius: calc(var(--radius) * .7); background: linear-gradient(130deg, var(--art-a), var(--art-b)); opacity: .9; }
+    .project-card h3 { position: relative; z-index: 1; margin: 0; font-family: var(--font-display); font-weight: var(--weight); font-size: clamp(1.35rem, 2.4vw, 1.85rem); letter-spacing: -.04em; }
+    .site-footer { display: flex; justify-content: space-between; flex-wrap: wrap; gap: 12px 24px; margin: 70px 0 38px; padding-top: 22px; border-top: 1px solid var(--line); color: var(--muted); font-size: .82rem; }
+    .install-note { color: var(--text); border-bottom: 1px solid var(--line); }
+    .hero{color:#fff7ed;border-color:#ed5a75}.hero .eyebrow,.hero .lead{color:#fff1e6}.hero .cta{background:#ffe55a;color:#321a5c}.project-card:nth-child(2){background:#bfe8fb}.project-card:nth-child(3){background:#d5f3a8}.project-card:nth-child(4){background:#f8bfdb}
+    @media (max-width: 700px) {
+      .page { width: min(100% - 36px, 540px); }
+      .site-header { min-height: 72px; align-items: center; }
+      .identity { gap: 0 8px; }
+      .identity span { width: 100%; font-size: .76rem; }
+      .top-link { font-size: .78rem; }
+      .hero { margin: 22px 0 52px; min-height: 0; padding: 33px 25px 39px; }
+      .eyebrow { margin-bottom: 23px; font-size: .68rem; }
+      h1 { font-size: clamp(2.08rem, 8vw, 3.15rem); }
+      h1 br { display: none; }
+      .lead { margin: 19px 0 24px; }
+      .project-grid { grid-template-columns: minmax(0, 1fr); gap: 15px; }
+      .project-card { min-height: 238px; padding: 22px; }
+      .site-footer { margin-top: 52px; }
+    }
+    @media (max-width: 360px) {
+      .page { width: calc(100% - 28px); }
+      .hero { padding: 28px 20px 34px; }
+      h1 { font-size: 2rem; }
+      .project-card { min-height: 220px; }
+    }
+  </style>
+</head>
+<body>
+  <div class="page">
+    <header class="site-header">
+      <div class="identity"><strong>홍길동</strong><span>AI 실무 프로젝트 과정</span></div>
+      <a class="top-link" href="#projects">프로젝트 보기</a>
+    </header>
+    <main>
+      <section class="hero" aria-labelledby="intro-title">
+        <div class="eyebrow"><span>AI 실무 프로젝트 과정</span><span>2026년 12월 5일 ~ 12월 15일</span></div>
+        <h1 id="intro-title">AI로 필요한 것을 <br>직접 만드는 홍길동</h1>
+        <p class="lead">AI 실무 프로젝트 과정에서 만든 결과물을 한곳에서 보여 줍니다.</p>
+        <a class="cta" href="#projects">프로젝트 보기 <span aria-hidden="true">↗</span></a>
+      </section>
+      <section id="projects" aria-labelledby="projects-title">
+        <div class="section-head"><div><p class="section-kicker">PROJECTS</p><h2 id="projects-title">프로젝트</h2></div><span class="section-count">04 / 준비 중</span></div>
+        <div class="project-grid">
+          <article class="project-card"><div class="card-top"><span class="project-number">01</span><span class="status">준비 중</span></div><div class="card-art" aria-hidden="true"></div><h3>쇼츠</h3></article>
+          <article class="project-card"><div class="card-top"><span class="project-number">02</span><span class="status">준비 중</span></div><div class="card-art" aria-hidden="true"></div><h3>일정공부 앱</h3></article>
+          <article class="project-card"><div class="card-top"><span class="project-number">03</span><span class="status">준비 중</span></div><div class="card-art" aria-hidden="true"></div><h3>MCP</h3></article>
+          <article class="project-card"><div class="card-top"><span class="project-number">04</span><span class="status">준비 중</span></div><div class="card-art" aria-hidden="true"></div><h3>API 앱</h3></article>
+        </div>
+      </section>
+    </main>
+    <footer class="site-footer"><span>마지막 업데이트 · 2026.12.08</span><span class="install-note">휴대폰 설치 안내</span></footer>
+  </div>
+</body>
+</html>
